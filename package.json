@@ -17,7 +17,7 @@
     "deploy:xbox": "node xbox/deploy-xbox.mjs"
   },
   "dependencies": {
-    "@geastack/apple": "^0.2.47",
+    "@geastack/apple": "^0.2.48",
     "@geastack/compiler": "^1.0.101",
     "@geastack/core": "^0.1.96",
     "@geastack/elements": "^0.1.10",
